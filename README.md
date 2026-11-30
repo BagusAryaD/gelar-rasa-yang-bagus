@@ -1,9 +1,9 @@
 # Dashboard Kualitas Udara & Dampak Kesehatan Indonesia (2024-2026)
 
-**Top 5 (Finalis) - Cabang Dashboard Analysis, Gelar Rasa 2026**
-Tema kompetisi: *"From Roots to Clarity, Revealing Meaningful Insight Through Data"*
-Tim **yang bagus** (Universitas Negeri Jakarta)
-[Ariya Zuhdi Ismail](https://www.linkedin.com/in/ariya-zuhdi-ismail-348202318/) · [Bagus Arya Dwipangga](https://www.bagusad.web.id/) · [Fabian Naufal Lidani](https://www.linkedin.com/in/fabiannaufal/)
+> **Top 5 (Finalis) - Cabang Dashboard Analysis, Gelar Rasa 2026**  
+> Tema kompetisi: *"From Roots to Clarity, Revealing Meaningful Insight Through Data"*  
+> Tim **yang bagus** (Universitas Negeri Jakarta)  
+> [Ariya Zuhdi Ismail](https://www.linkedin.com/in/ariya-zuhdi-ismail-348202318/) · [Bagus Arya Dwipangga](https://www.bagusad.web.id/) · [Fabian Naufal Lidani](https://www.linkedin.com/in/fabiannaufal/)
 
 Dashboard analitik interaktif untuk mengeksplorasi kualitas udara (`PM2.5`, kategori ISPU, polutan lain, dan faktor meteorologi) di **27 stasiun AQMS** serta keterkaitannya dengan data kunjungan aktual **27 rumah sakit rujukan di 21 provinsi** Indonesia pada periode **1 Januari 2024 - 14 Oktober 2026**.
 
