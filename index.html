@@ -4,7 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>DA2026_yang bagus_Ariya Zuhdi Ismail</title>
-  <meta name="description" content="Dashboard DA Gelar Rasa 2026 — Tim yang bagus. ECharts + MapLibre lokal (offline).">
+  <meta name="description" content="Dashboard analitik kualitas udara (PM2.5, ISPU) di 27 stasiun AQMS dan kunjungan kesehatan di 27 RS rujukan Indonesia (2024–2026). Dibangun dengan ECharts, MapLibre, dan Native ES Modules.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="DA2026_yang bagus — Dashboard Kualitas Udara & Dampak Kesehatan Indonesia">
+  <meta property="og:description" content="Eksplorasi interaktif tren PM2.5 nasional, pola diurnal 24 jam, analisis meteorologi-emisi, dan korelasi kunjungan kesehatan lintas 21 provinsi.">
+  <meta property="og:image" content="assets/logo.png">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/logo.png">
   <link rel="preload" href="assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -99,6 +104,7 @@
           <button class="icon-btn" id="btn-filter-close" type="button" aria-label="Tutup filter">✕</button>
         </div>
         <div class="filter-group">
+          <label class="filter-label mobile-only" for="filter-date">Tanggal</label>
           <input class="select date-input" type="date" id="filter-date" min="2024-01-01" max="2026-10-14" value="2026-10-14" aria-label="Tanggal acuan" title="Tanggal acuan">
         </div>
         <div class="filter-group">
@@ -131,7 +137,24 @@
       </div>
 
       <main class="main">
-        <section class="page" id="page" aria-live="polite"></section>
+        <section class="page" id="page" aria-live="polite">
+          <div class="sk-wrap" aria-busy="true" aria-label="Memuat data dashboard">
+            <div class="sk-head">
+              <div class="sk-bar sk-title"></div>
+              <div class="sk-bar sk-meta"></div>
+            </div>
+            <div class="kpi-row">
+              <div class="card sk-kpi"><div class="sk-bar sk-sm"></div><div class="sk-bar sk-lg"></div></div>
+              <div class="card sk-kpi"><div class="sk-bar sk-sm"></div><div class="sk-bar sk-lg"></div></div>
+              <div class="card sk-kpi"><div class="sk-bar sk-sm"></div><div class="sk-bar sk-lg"></div></div>
+              <div class="card sk-kpi"><div class="sk-bar sk-sm"></div><div class="sk-bar sk-lg"></div></div>
+            </div>
+            <div class="grid-12">
+              <div class="card span-7 sk-panel"><div class="sk-bar sk-sm"></div><div class="sk-block"></div></div>
+              <div class="card span-5 sk-panel"><div class="sk-bar sk-sm"></div><div class="sk-block"></div></div>
+            </div>
+          </div>
+        </section>
       </main>
     </div>
 
@@ -197,6 +220,6 @@
 
   <script src="assets/vendor/echarts.min.js"></script>
   <script src="assets/vendor/maplibre-gl.js"></script>
-  <script src="assets/app.js"></script>
+  <script type="module" src="assets/js/main.js"></script>
 </body>
 </html>
